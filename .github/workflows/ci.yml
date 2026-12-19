@@ -1,0 +1,36 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    # Both, because line endings and file paths differ between them.
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      # Compiles with every warning treated as an error, runs the tests, and builds the jar.
+      - name: Build and test
+        run: mvn --batch-mode verify
+
+      # One command per step: on Windows, a step only fails if its last command does.
+      - name: Look up one prefix
+        run: java -jar target/autocomplete.jar data/us-states.txt --prefix new
+
+      - name: Time both versions
+        run: java -jar target/autocomplete.jar --random 200000 --compare

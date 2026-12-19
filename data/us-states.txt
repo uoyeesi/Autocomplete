@@ -1,0 +1,54 @@
+# The 50 U.S. states, weighted by resident population in the 2020 Census (April 1, 2020).
+# Source: U.S. Census Bureau, 2020 Census. The District of Columbia is not a state, so it is not here.
+# Each line: the weight, a tab, then the text.
+
+5024279	Alabama
+733391	Alaska
+7151502	Arizona
+3011524	Arkansas
+39538223	California
+5773714	Colorado
+3605944	Connecticut
+989948	Delaware
+21538187	Florida
+10711908	Georgia
+1455271	Hawaii
+1839106	Idaho
+12812508	Illinois
+6785528	Indiana
+3190369	Iowa
+2937880	Kansas
+4505836	Kentucky
+4657757	Louisiana
+1362359	Maine
+6177224	Maryland
+7029917	Massachusetts
+10077331	Michigan
+5706494	Minnesota
+2961279	Mississippi
+6154913	Missouri
+1084225	Montana
+1961504	Nebraska
+3104614	Nevada
+1377529	New Hampshire
+9288994	New Jersey
+2117522	New Mexico
+20201249	New York
+10439388	North Carolina
+779094	North Dakota
+11799448	Ohio
+3959353	Oklahoma
+4237256	Oregon
+13002700	Pennsylvania
+1097379	Rhode Island
+5118425	South Carolina
+886667	South Dakota
+6910840	Tennessee
+29145505	Texas
+3271616	Utah
+643077	Vermont
+8631393	Virginia
+7705281	Washington
+1793716	West Virginia
+5893718	Wisconsin
+576851	Wyoming
